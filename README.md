@@ -121,28 +121,33 @@ Developed small applications to strengthen frontend development skills.
 </p>
 
 
-## 🤝 Let's Connect
+
+<h2 align="center">🤝 Let's Connect</h2>
 
 <p align="center">
-  <a href="https://github.com/kamalpratapsingh07">
-    <img height="55" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <a href="https://github.com/kamalpratapsingh07" target="_blank">
+    <img src="https://img.icons8.com/fluency/96/github.png"
+         width="70" height="70" alt="GitHub"/>
   </a>
-  <a href="https://www.linkedin.com/in/kamalkumar07/">
-    <img height="55" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  &nbsp;&nbsp;&nbsp;
+  <a href="YOUR_LINKEDIN_URL" target="_blank">
+    <img src="https://img.icons8.com/color/96/linkedin.png"
+         width="70" height="70" alt="LinkedIn"/>
   </a>
- <a href="mailto:youremail@gmail.com">
-  <img height="55"
-       src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  &nbsp;&nbsp;&nbsp;
+  <a href="mailto:YOUR_EMAIL">
+    <img src="https://img.icons8.com/color/96/gmail-new.png"
+         width="70" height="70" alt="Gmail"/>
   </a>
 </p>
 
-
----
+<hr/>
 
 <p align="center">
-  **"Learning by building. Growing by improving."**
+  <i>Learning by building. Growing by improving.</i>
 </p>
 
-<p align="center">
+<h3 align="center">
   ⭐ Thanks for visiting my GitHub profile!
-</p>
+</h3>
+
