@@ -123,56 +123,39 @@ Developed small applications to strengthen frontend development skills.
 
 
 
-<h2 align="center">🤝 Let's Connect</h2>
+## 🤝 Let's Connect
 
-<table align="center" width="75%">
-  <tr>
-    <td align="center" width="33%">
-      <a href="mailto:kamalpratapsingh1100024@gmail.com">
-        <img
-          src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"
-          height="45"
-          alt="Gmail"
-        />
-        <br/><br/>
-        Email Me
-      </a>
-    </td>
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" width="200">
+        <a href="mailto:kamalpratapsingh1100024@gmail.com">
+          <img src="https://dzdw2zccyu2wu.cloudfront.net/overview/gmail.png" width="50" /><br/>
+          <sub><b>Email Me</b></sub>
+        </a>
+      </td>
+      <td align="center" width="200">
+        <a href="https://linkedin.com/in/kamalkumar07">
+          <img src="https://dzdw2zccyu2wu.cloudfront.net/overview/linkedin.png" width="50" /><br/>
+          <sub><b>Connect on LinkedIn</b></sub>
+        </a>
+      </td>
+      <td align="center" width="200">
+  <a href="https://x.com/kamalpratap07">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/5/5a/X_icon_2.svg" width="50" /><br/>
+    <sub><b>Follow on X</b></sub>
+  </a>
+</td>
+    </tr>
+  </table>
+</div>
 
-    <td align="center" width="33%">
-      <a href="YOUR_LINKEDIN_PROFILE_URL">
-        <img
-          src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"
-          height="45"
-          alt="LinkedIn"
-        />
-        <br/><br/>
-        Connect on LinkedIn
-      </a>
-    </td>
 
-    <td align="center" width="33%">
-      <a href="YOUR_X_PROFILE_URL">
-        <img
-          src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"
-          height="45"
-          alt="X"
-        />
-        <br/><br/>
-        Follow on X
-      </a>
-    </td>
-  </tr>
-</table>
+<div align="center">
 
-<br/>
-<hr/>
+*"The best way to predict the future is to build it."* – Alan Kay
 
-<p align="center">
-  <i>"The best way to predict the future is to build it."</i>
-  – Alan Kay
-</p>
+> **Always learning. Always building. Always improving.**
 
-<h3 align="center">
-  Always learning. Always building. Always improving.
-</h3>
+
+</div>
