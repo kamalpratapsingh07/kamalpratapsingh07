@@ -122,32 +122,50 @@ Developed small applications to strengthen frontend development skills.
 
 
 
-<h2 align="center">🤝 Let's Connect</h2>
+<h2>🤝 Let's Connect</h2>
 
-<p align="center">
-  <a href="https://github.com/kamalpratapsingh07" target="_blank">
-    <img src="https://img.icons8.com/fluency/96/github.png"
-         width="70" height="70" alt="GitHub"/>
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="YOUR_LINKEDIN_URL" target="_blank">
-    <img src="https://img.icons8.com/color/96/linkedin.png"
-         width="70" height="70" alt="LinkedIn"/>
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="mailto:YOUR_EMAIL">
-    <img src="https://img.icons8.com/color/96/gmail-new.png"
-         width="70" height="70" alt="Gmail"/>
-  </a>
-</p>
+<table align="center" width="75%">
+  <tr>
+    <td align="center" width="33%">
+      <a href="mailto:YOUR_EMAIL">
+        <img src="https://cdn.simpleicons.org/gmail/EA4335"
+             width="55" height="55" alt="Gmail"/>
+        <br/>
+        <b>Email Me</b>
+      </a>
+    </td>
+
+    <td align="center" width="33%">
+      <a href="YOUR_LINKEDIN_URL">
+        <img src="https://cdn.simpleicons.org/linkedin/0A66C2"
+             width="55" height="55" alt="LinkedIn"/>
+        <br/>
+        <b>Connect on LinkedIn</b>
+      </a>
+    </td>
+
+    <td align="center" width="33%">
+      <a href="YOUR_X_URL">
+        <img src="https://cdn.simpleicons.org/x/000000"
+             width="55" height="55" alt="X"/>
+        <br/>
+        <b>Follow on X</b>
+      </a>
+    </td>
+  </tr>
+</table>
+
+<br/>
 
 <hr/>
 
 <p align="center">
-  <i>Learning by building. Growing by improving.</i>
+  <i>"The best way to predict the future is to build it."</i>
+  – Alan Kay
 </p>
 
-<h3 align="center">
-  ⭐ Thanks for visiting my GitHub profile!
-</h3>
+<br/>
 
+<h3 align="center">
+  Always learning. Always building. Always improving.
+</h3>
