@@ -122,49 +122,56 @@ Developed small applications to strengthen frontend development skills.
 
 
 
-<h2>🤝 Let's Connect</h2>
+
+<h2 align="center">🤝 Let's Connect</h2>
 
 <table align="center" width="75%">
   <tr>
     <td align="center" width="33%">
       <a href="mailto:kamalpratapsingh1100024@gmail.com">
-        <img src="https://cdn.simpleicons.org/gmail/EA4335"
-             width="55" height="55" alt="Gmail"/>
-        <br/>
-        <b>Email Me</b>
+        <img
+          src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"
+          height="45"
+          alt="Gmail"
+        />
+        <br/><br/>
+        Email Me
       </a>
     </td>
 
     <td align="center" width="33%">
-      <a href="https://www.linkedin.com/in/kamalkumar07/">
-        <img src="https://cdn.simpleicons.org/linkedin/0A66C2"
-             width="55" height="55" alt="LinkedIn"/>
-        <br/>
-        <b>Connect on LinkedIn</b>
+      <a href="YOUR_LINKEDIN_PROFILE_URL">
+        <img
+          src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"
+          height="45"
+          alt="LinkedIn"
+        />
+        <br/><br/>
+        Connect on LinkedIn
       </a>
     </td>
 
     <td align="center" width="33%">
-      <a href="https://x.com/kamalpratap07">
-        <img src="https://cdn.simpleicons.org/x/000000"
-             width="55" height="55" alt="X"/>
-        <br/>
-        <b>Follow on X</b>
+      <a href="YOUR_X_PROFILE_URL">
+        <img
+          src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"
+          height="45"
+          alt="X"
+        />
+        <br/><br/>
+        Follow on X
       </a>
     </td>
   </tr>
 </table>
 
 <br/>
-
 <hr/>
 
 <p align="center">
   <i>"The best way to predict the future is to build it."</i>
   – Alan Kay
 </p>
-
-<br/>
 
 <h3 align="center">
   Always learning. Always building. Always improving.
