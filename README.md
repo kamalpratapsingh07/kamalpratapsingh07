@@ -120,19 +120,21 @@ Developed small applications to strengthen frontend development skills.
   <img width="90%" src="https://streak-stats.demolab.com?user=kamalpratapsingh07&theme=tokyonight&hide_border=true" />
 </p>
 
+
 ## 🤝 Let's Connect
 
 <p align="center">
   <a href="https://github.com/kamalpratapsingh07">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+    <img height="55" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <a href="[https://www.linkedin.com/in/kamalkumar07/]">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <a href="YOUR_LINKEDIN_URL">
+    <img height="55" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="mailto:[kamalkumar1100024@gmail.com]">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  <a href="mailto:YOUR_EMAIL">
+    <img height="55" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
+
 
 ---
 
