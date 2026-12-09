@@ -127,7 +127,7 @@ Developed small applications to strengthen frontend development skills.
 <table align="center" width="75%">
   <tr>
     <td align="center" width="33%">
-      <a href="mailto:YOUR_EMAIL">
+      <a href="mailto:kamalpratapsingh1100024@gmail.com">
         <img src="https://cdn.simpleicons.org/gmail/EA4335"
              width="55" height="55" alt="Gmail"/>
         <br/>
@@ -136,7 +136,7 @@ Developed small applications to strengthen frontend development skills.
     </td>
 
     <td align="center" width="33%">
-      <a href="YOUR_LINKEDIN_URL">
+      <a href="https://www.linkedin.com/in/kamalkumar07/">
         <img src="https://cdn.simpleicons.org/linkedin/0A66C2"
              width="55" height="55" alt="LinkedIn"/>
         <br/>
@@ -145,7 +145,7 @@ Developed small applications to strengthen frontend development skills.
     </td>
 
     <td align="center" width="33%">
-      <a href="YOUR_X_URL">
+      <a href="https://x.com/kamalpratap07">
         <img src="https://cdn.simpleicons.org/x/000000"
              width="55" height="55" alt="X"/>
         <br/>
