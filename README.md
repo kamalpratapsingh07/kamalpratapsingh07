@@ -130,7 +130,7 @@ Developed small applications to strengthen frontend development skills.
   <a href="https://www.linkedin.com/in/kamalkumar07/">
     <img height="55" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="kamalpratapsingh">
+  <a href="mailto:kamalpratapsingh1100024@gmail.com">
     <img height="55" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
