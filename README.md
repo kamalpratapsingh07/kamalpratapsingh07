@@ -78,7 +78,7 @@ A file management application with frontend and backend integration.
 - Rename and delete operations.
 - Backend file management using Node.js File System module.
 
-**GitHub:** [Add Repository URL]
+**GitHub:** [ https://github.com/kamalpratapsingh07/File-storage-application ]
 
 ### 2. TCP File Transfer Application
 
@@ -92,7 +92,7 @@ A practical project exploring network communication and file transfer.
 - Understanding data transmission.
 - Exploring client-server architecture.
 
-**GitHub:** [Add Repository URL]
+**GitHub:** [................]
 
 ### 3. React.js Practice Applications
 
@@ -107,7 +107,7 @@ Developed small applications to strengthen frontend development skills.
 - Calculator UI.
 - Country information application.
 
-**GitHub:** []
+**GitHub:** [.................]
 
 ## 📊 GitHub Analytics
 
