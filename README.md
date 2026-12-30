@@ -9,7 +9,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=06B6D4&center=true&vCenter=true&width=750&lines=Hi%2C+I'm+Kamalpratapsingh+%F0%9F%91%8B;Aspiring+Software+Engineer;Building+Full+Stack+Applications;Exploring+Backend+Development;Turning+Ideas+Into+Code;Always+Learning.+Always+Building." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=06B6D4&center=true&vCenter=true&width=750&lines=Hi%2C+I'm+Kamalpratapsingh+%F0%9F%91%8B;Aspiring+MERN+Stack+Developer;Building+Full+Stack+Applications;Exploring+Backend+Development;Turning+Ideas+Into+Code;Always+Learning.+Always+Building." alt="Typing SVG" />
 
 <br/><br/>
 
