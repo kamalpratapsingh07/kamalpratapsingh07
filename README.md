@@ -1,161 +1,230 @@
-# 👋 Hi, I'm Kamalpratapsingh
 
-### Aspiring MERN Stack Developer | B.Sc. Mathematics & Physics
+<!-- ===================================================== -->
+<!--                    ANIMATED HEADER                    -->
+<!-- ===================================================== -->
 
-Building web applications, exploring backend development, and continuously improving through hands-on coding.
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Kamalpratapsingh&fontSize=45&fontColor=ffffff&fontAlignY=38&desc=Aspiring%20MERN%20Stack%20Developer&descAlignY=58&animation=fadeIn" width="100%" />
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Kamalpratapsingh+%F0%9F%91%8B;Aspiring+MERN+Stack+Developer;Building+Full+Stack+Web+Applications;Exploring+Backend+Development;Learn+by+Building.+Improve+by+Practicing." alt="Typing SVG" />
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=kamalpratapsingh07&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge" alt="Profile views"/>
+
+</div>
 
 ---
 
-## 🚀 About Me
+<!-- ===================================================== -->
+<!--                       ABOUT ME                        -->
+<!-- ===================================================== -->
 
-I'm an aspiring Full Stack Developer passionate about building interactive and practical web applications.
+## 👨‍💻 About Me
 
-- 🎓 B.Sc. in Mathematics & Physics (2022).
-- 💻 Completed a Diploma in Computer Applications (2023).
-- 🌱 Learning and building applications using the MERN Stack.
+Hello! I'm **Kamalpratapsingh**, an aspiring MERN Stack Developer who enjoys understanding how web applications work behind the scenes.
+
+I'm passionate about building practical applications, solving development challenges, and continuously improving my programming fundamentals.
+
+- 🎓 B.Sc. Mathematics & Physics (2022).
+- 💻 Diploma in Computer Applications (2023).
+- 🌱 Currently exploring Node.js, Express.js, and MongoDB.
 - ⚡ Interested in backend development, REST APIs, and database management.
-- 🔍 Enjoy exploring how things work behind the scenes.
-- 🎯 My goal is to become a skilled Full Stack Software Engineer.
+- 🔍 Love understanding the logic behind technologies.
+- 🎯 Working towards becoming a skilled Full Stack Software Engineer.
 
-```javascript
-const kamal = {
-  role: "Aspiring MERN Stack Developer",
-  education: ["B.Sc. Mathematics & Physics", "DCA"],
-  frontend: ["HTML", "CSS", "JavaScript", "React"],
-  backend: ["Node.js", "Express.js"],
-  database: ["MongoDB"],
-  currentlyLearning: [
-    "Backend Development",
-    "MongoDB",
-    "Full Stack Development"
-  ],
-  philosophy: "Learn by building. Improve by practicing."
-};
-```
+### 💭 My Development Philosophy
 
-## 🎯 What I'm Working On
+> Don't just learn technologies. Understand them, build with them, and solve real problems.
 
-**Full Stack Web Development**
+---
 
-- Building frontend interfaces using React.js.
-- Learning backend development with Node.js and Express.js.
-- Practicing MongoDB database operations.
-- Developing REST APIs and integrating frontend with backend.
-- Improving CSS layouts using Flexbox and Grid.
+<!-- ===================================================== -->
+<!--                   CURRENT FOCUS                       -->
+<!-- ===================================================== -->
+
+## 🚀 Currently Working On
+
+<table>
+<tr>
+<td width="50%">
+
+### 🔧 Backend Development
+
+- Node.js fundamentals
+- Express.js architecture
+- REST API development
+- Authentication & authorization
+- File handling and streams
+
+</td>
+<td width="50%">
+
+### 🗄️ Database & Full Stack
+
+- MongoDB CRUD operations
+- Database relationships
+- MongoDB operators
+- React and backend integration
+- Building practical applications
+
+</td>
+</tr>
+</table>
+
+---
+
+<!-- ===================================================== -->
+<!--                     TECH STACK                        -->
+<!-- ===================================================== -->
 
 ## 💻 Tech Stack
 
-### Frontend
+### Frontend Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react" />
+<img src="https://skillicons.dev/icons?i=html,css,js,react" />
 </p>
 
 ### Backend & Database
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb" />
 </p>
 
 ### Tools & Development Environment
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm" />
 </p>
+
+---
+
+<!-- ===================================================== -->
+<!--                  FEATURED PROJECTS                    -->
+<!-- ===================================================== -->
 
 ## 🚀 Featured Projects
 
-### 1. File Storage Application
+### 01. 📁 File Storage Application
 
-**Tech Stack:** React.js, Node.js, Express.js, JavaScript
+**React.js | Node.js | Express.js | MongoDB**
 
-A file management application with frontend and backend integration.
+A full-stack file management application inspired by cloud storage platforms.
 
 **Key Features:**
+
 - File uploading and downloading.
 - Nested directory navigation.
-- File and directory creation.
-- Rename and delete operations.
-- Backend file management using Node.js File System module.
+- Create and rename files and directories.
+- Delete files and directories.
+- Backend file management using Node.js File System APIs.
+- User authentication and access control.
 
-**GitHub:** [ https://github.com/kamalpratapsingh07/File-storage-application ]
+🔗 [Explore Repository](https://github.com/kamalpratapsingh07/File-storage-application)
 
-### 2. TCP File Transfer Application
+### 02. 🌐 TCP File Transfer Application
 
-**Tech Stack:** Node.js, TCP, Net Module
+**Node.js | TCP | Net Module**
 
-A practical project exploring network communication and file transfer.
+A practical networking project exploring communication between clients and servers.
 
 **Key Features:**
+
 - TCP server-client communication.
 - File transfer using network sockets.
 - Understanding data transmission.
 - Exploring client-server architecture.
 
-**GitHub:** [................]
+🔗 [Explore Repository](YOUR_TCP_PROJECT_URL)
 
-### 3. React.js Practice Applications
+### 03. ⚛️ React Practice Applications
 
-**Tech Stack:** React.js, JavaScript, HTML, CSS
+**React.js | JavaScript | HTML | CSS**
 
-Developed small applications to strengthen frontend development skills.
+A collection of applications developed to strengthen frontend development fundamentals.
 
 **Key Features:**
-- Registration and login forms.
+
+- Registration and login interfaces.
 - Controlled components and state management.
 - React Router navigation.
 - Calculator UI.
 - Country information application.
 
-**GitHub:** [.................]
+🔗 [Explore Repository](YOUR_REACT_PROJECT_URL)
+
+---
+
+<!-- ===================================================== -->
+<!--                  GITHUB ANALYTICS                     -->
+<!-- ===================================================== -->
 
 ## 📊 GitHub Analytics
 
-<p align="center">
-  <img width="55%" src="https://github-readme-stats.vercel.app/api?username=kamalpratapsingh07&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kamalpratapsingh07&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img width="90%" src="https://streak-stats.demolab.com?user=kamalpratapsingh07&theme=tokyonight&hide_border=true" />
-</p>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=kamalpratapsingh07&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
 
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kamalpratapsingh07&layout=compact&theme=tokyonight&hide_border=true" />
 
+<br/>
 
+<img width="75%" src="https://streak-stats.demolab.com?user=kamalpratapsingh07&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+<!-- ===================================================== -->
+<!--                CONTRIBUTION SNAKE                     -->
+<!-- ===================================================== -->
+
+## 🐍 My Contribution Journey
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/kamalpratapsingh07/kamalpratapsingh07/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%" />
+
+</div>
+
+---
+
+<!-- ===================================================== -->
+<!--                    CONNECT                            -->
+<!-- ===================================================== -->
 
 ## 🤝 Let's Connect
 
 <div align="center">
-  <table>
-    <tr>
-      <td align="center" width="200">
-        <a href="mailto:kamalpratapsingh1100024@gmail.com">
-          <img src="https://dzdw2zccyu2wu.cloudfront.net/overview/gmail.png" width="50" /><br/>
-          <sub><b>Email Me</b></sub>
-        </a>
-      </td>
-      <td align="center" width="200">
-        <a href="https://linkedin.com/in/kamalkumar07">
-          <img src="https://dzdw2zccyu2wu.cloudfront.net/overview/linkedin.png" width="50" /><br/>
-          <sub><b>Connect on LinkedIn</b></sub>
-        </a>
-      </td>
-      <td align="center" width="200">
-  <a href="https://x.com/kamalpratap07">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/5/5a/X_icon_2.svg" width="50" /><br/>
-    <sub><b>Follow on X</b></sub>
-  </a>
-</td>
-    </tr>
-  </table>
+
+<a href="mailto:contactkamal07@gmail.com">
+<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://linkedin.com/in/kamalkumar07">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://x.com/kamalpratap07">
+<img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"/>
+</a>
+
 </div>
 
+---
 
 <div align="center">
 
-*"The best way to predict the future is to build it."* – Alan Kay
+### 💡 A little reminder
 
-> **Always learning. Always building. Always improving.**
+*"The best way to predict the future is to build it."*
 
+**Always Learning. Always Building. Always Improving.**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer" width="100%"/>
 
 </div>
