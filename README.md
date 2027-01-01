@@ -29,8 +29,8 @@ Hello! I'm **Kamalpratapsingh**, an aspiring MERN Stack Developer passionate abo
 
 I enjoy solving programming challenges, understanding backend concepts, and continuously improving my development skills through hands-on practice.
 
-- 🎓 B.Sc. Mathematics & Physics (2022).
-- 💻 Diploma in Computer Applications (2023).
+- 🎓 B.Sc. Mathematics & Physics.
+- 💻 Diploma in Computer Applications.
 - 🌱 Learning and building applications using the MERN Stack.
 - ⚡ Interested in backend development, REST APIs, and database management.
 - 🔍 Enjoy exploring programming concepts and understanding their internal working.
